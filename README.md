@@ -31,9 +31,6 @@ A comprehensive guide covering essential Git commands and concepts for both loca
 - `git stash` — temporarily save unfinished work  
 - `git clean` — remove untracked files  
 
-### 🔹 Tags & Versions
-- `git tag` — mark important versions  
-
 ### 🔹 Remote Commands (GitHub)
 - `git remote add origin` — connect local to GitHub  
 - `git push` — upload commits  
@@ -64,7 +61,6 @@ A comprehensive guide covering essential Git commands and concepts for both loca
 - **Pull Requests** — Proposing and reviewing code changes collaboratively
 - **Code Review Process** — Best practices for reviewing and discussing changes
 - **Conflict Resolution** — Handling merge conflicts in team environments
-- **Project Management Tools** — Using GitHub issues, discussions, and releases
 - **Repository Synchronization** — Mastering push, pull, fetch, and clone operations
 
 ---
@@ -80,7 +76,3 @@ This repository serves as a reference guide for Git and GitHub workflows. Whethe
 - [Official Git Documentation](https://git-scm.com/doc)
 - [GitHub Guides](https://guides.github.com/)
 - [Interactive Git Tutorial](https://learngitbranching.js.org/)
-
----
-
-**Happy Coding! 🎉**
